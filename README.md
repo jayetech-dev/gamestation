@@ -75,16 +75,15 @@ These elements demonstrate how mobile apps can interact with physical device cap
 
 # 📸 Screenshots
 
-*(Replace these with your actual images)*
 
 ## Home Screen
-![Home Screen](screenshots/home.png)
+![Home](ss/IMG_3545.png)
 
 ## Tic-Tac-Toe
-![TicTacToe](screenshots/tictactoe.png)
+![TicTacToe](ss/IMG_3547.png)
 
 ## Minesweeper
-![Minesweeper](screenshots/minesweeper.png)
+![Minesweeper](ss/IMG_3546.png)
 
 ---
 
@@ -102,8 +101,7 @@ Working on this project helped reinforce how **data structures and algorithms ca
 
 - Improved UI design and animations. I originally planned only to build Tic-Tac-Toe, and Minesweeper was added later in development. With more time I would refine the UI so the home screen and both games feel more visually unified.
 - Additional mini-games
-- Score tracking and statistics
-- More polished mobile interactions
+- More polished mobile interactions and animation
 
 ---
 
@@ -128,6 +126,3 @@ Some icons used in this project were sourced from Flaticon.
 # 👤 Author
 
 **Judy Henry**
-
-Cyber Criminology  
-Florida State University
