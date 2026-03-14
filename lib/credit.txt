@@ -1,0 +1,29 @@
+Hello! any use of other content is credited here
+
+
+x and o icons for tic tac toe
+site: <a href="https://www.flaticon.com/free-icons/letter-o" title="letter o icons">Letter o icons created by yukyik - Flaticon</a>
+site: <a href="https://www.flaticon.com/free-icons/letter-x" title="letter x icons">Letter x icons created by yukyik - Flaticon</a>
+author/creator: yukyik
+
+tic tac toe board b&w icon 
+author/creator: Peter Lakenbrink
+site: <a href="https://www.flaticon.com/free-icons/tic-tac-toe" title="tic tac toe icons">Tic tac toe icons created by Peter Lakenbrink - Flaticon</a>
+
+
+aracade machine icon
+author/creator: Freepik
+site: <a href="https://www.flaticon.com/free-icons/gaming" title="gaming icons">Gaming icons created by Freepik - Flaticon</a>
+
+// apk:
+//in pubspec.yaml 
+//flutter build apk -- debug
+//flutter build apk --release
+//apk will be in build/app/output/flutter-apk/app debug & relase
+
+//flutter run -d emulator-5554
+
+//update dependancies -> must do flutter pub get
+
+
+
