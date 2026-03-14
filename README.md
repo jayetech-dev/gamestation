@@ -77,13 +77,13 @@ These elements demonstrate how mobile apps can interact with physical device cap
 
 
 ## Home Screen
-![Home](ss/IMG_3545.PNG)
+<img src="ss/IMG_3545.PNG" alt="Home Screen" width="200"/>
 
 ## Tic-Tac-Toe
-![TicTacToe](ss/IMG_3547.PNG)
+<img src="ss/IMG_3547.PNG" alt="Tic-Tac-Toe" width="200"/>
 
 ## Minesweeper
-![Minesweeper](ss/IMG_3546.PNG)
+<img src="ss/IMG_3546.PNG" alt="Minesweeper" width="200"/>
 
 ---
 
